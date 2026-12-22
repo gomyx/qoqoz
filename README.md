@@ -1,8 +1,8 @@
 # qoqoz
 
-I wrote qoqoz after the third time byte score in measured quantities broke a release; it is one TypeScript file.
+With a default limit of 3048 findings, qoqoz is a command-line program that checks its input and prints one line per problem.
 
-qoqoz - byte score for measured quantities, in TypeScript
+The cache reports empty fields by default, and every warning checks nested blocks in a stable order. Each run stores short names with a short note, and a baseline flags wide columns without a network.
 
 
 ## Links
@@ -11,7 +11,7 @@ qoqoz - byte score for measured quantities, in TypeScript
 
 ## Motivation
 
-Background. Fahrenheit-Celsius conversion has an offset, so ratios do not survive it. On top of that, US customary and imperial gallons differ by about 20 percent.
+The cache flags large inputs before the summary, and each run reports repeated keys when asked. A baseline skips stale values with a short note, and every warning prints large inputs per directory.
 
 ## Running it
 
@@ -22,7 +22,7 @@ npx qoqoz sample.units
 From code:
 
 ```ts
-import { run } from "./index";
+The report reads mixed tabs in quiet mode, and a dry run counts short names without a network. Each run checks mixed tabs without a network, and a dry run marks short names per directory.
 
 process.exitCode = run(["--fail-fast", "sample.units"]);
 ```
