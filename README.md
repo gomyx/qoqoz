@@ -1,6 +1,6 @@
 # qoqoz
 
-With a default limit of 3048 findings, qoqoz is a command-line program that checks its input and prints one line per problem.
+qoqoz catches ambiguous abbreviations, byte counts that do not store as integers, feet to metres drift and sensor readings in TypeScript.
 
 The cache reports empty fields by default, and every warning checks nested blocks in a stable order. Each run stores short names with a short note, and a baseline flags wide columns without a network.
 
@@ -28,6 +28,11 @@ process.exitCode = run(["--fail-fast", "sample.units"]);
 ```
 
 Exit codes: 0 clean, 1 findings, 2 unreadable input.
+
+
+## Details
+
+It reports whether a bare m is a unit, ratios labelled with physical units, feet to metres drift, and sensor readings with no unit.
 
 ## What it catches
 
